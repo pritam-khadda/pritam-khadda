@@ -177,6 +177,7 @@ A computer vision project that recognizes hand gestures and translates them into
 
 ## 🤝 Connect With Me
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/pritam-khadda/?utm_source=chatgpt.com)
 <div align="center">
 
 <a href="https://github.com/pritam-khadda">
